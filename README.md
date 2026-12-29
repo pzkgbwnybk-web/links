@@ -1,21 +1,18 @@
-# okada. — página de links
+# okada. — página de links (versão 2)
 
-Página pessoal minimalista em HTML, CSS e JavaScript puro.
+Página pessoal em HTML, CSS e JavaScript puro, com foto de perfil e ícones de marca.
 
-## Publicar no GitHub Pages
+## Atualizar no GitHub pelo navegador
 
-1. Crie um repositório chamado `links` (ou outro nome) na sua conta GitHub.
-2. Envie `index.html`, `style.css` e `script.js` para a raiz do repositório.
-3. No repositório, acesse **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**.
-5. Selecione a branch `main` e a pasta `/ (root)`, depois clique em **Save**.
-6. Aguarde a publicação. Para um repositório chamado `links`, o endereço será:
-   `https://pzkgbwnybk-web.github.io/links/`
+1. Abra https://github.com/pzkgbwnybk-web/links
+2. Clique em **Add file → Upload files**.
+3. Envie os arquivos desta pasta, incluindo `profile.webp`.
+4. Se solicitado, escolha substituir os arquivos existentes.
+5. Clique em **Commit changes**.
 
-## Personalização
+O `profile.webp` precisa ficar na mesma pasta/raiz que `index.html`.
 
-- Altere `okada.` e a frase de apresentação em `index.html`.
-- Atualize os links diretamente nos atributos `href`.
-- Personalize cores, espaçamentos e fontes em `style.css`.
+O site continua publicado em:
+https://pzkgbwnybk-web.github.io/links/
 
-Os ícones são carregados pela biblioteca Lucide via CDN e a fonte pela Google Fonts.
+Os ícones de Instagram, Strava, Last.fm, YouTube e GitHub são carregados do Simple Icons via CDN. O Skoob usa um lettering tipográfico, pois não há ícone oficial correspondente nessa coleção.
